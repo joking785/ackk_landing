@@ -1,11 +1,12 @@
 type ProjectCardProps = {
   title: string
   image: string
+  onSelect: () => void
 }
 
-export function ProjectCard({ title, image }: ProjectCardProps) {
+export function ProjectCard({ title, image, onSelect }: ProjectCardProps) {
   return (
-    <figure className="group relative isolate flex h-[400px] w-full max-w-[576px] flex-col justify-end overflow-hidden rounded-[40px]">
+    <a href="#solutions" onClick={onSelect} className="group relative cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white isolate flex h-[400px] w-full max-w-[576px] flex-col justify-end overflow-hidden rounded-[40px]">
       <img
         src={image}
         alt={title}
@@ -16,11 +17,11 @@ export function ProjectCard({ title, image }: ProjectCardProps) {
         className="project-card-image-dim pointer-events-none absolute inset-0"
         aria-hidden
       />
-      <figcaption className="relative z-10 w-full shrink-0">
+      <div className="relative z-10 w-full shrink-0">
         <div className="project-card-bottom-bar flex min-h-[141px] w-full flex-col items-center justify-center rounded-[40px] p-12">
           <span className="member-card-name text-center text-balance">{title}</span>
         </div>
-      </figcaption>
-    </figure>
+      </div>
+    </a>
   )
 }
