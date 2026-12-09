@@ -7,7 +7,7 @@ const directions = [
   {
     id: 'gis',
     title: 'Государственные информационные системы',
-    image: getIndustryImageSrc('gis') ?? 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.jpg',
+    image: getIndustryImageSrc('gis') ?? 'https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&dpr=1&h=750&w=1260',
   },
 ]
 
