@@ -92,6 +92,9 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
             </div>
           ) : null}
 
+          {m?.operator && <FieldBlock label="Оператор системы">{m.operator}</FieldBlock>}
+          {m?.launchYear && <FieldBlock label="Год ввода в эксплуатацию">{m.launchYear}</FieldBlock>}
+
           <FieldBlock label="Описание">{solution.description}</FieldBlock>
 
           {m?.industries ? (
@@ -105,6 +108,13 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
           {m?.deployments ? (
             <FieldBlock label="Внедрения">{m.deployments}</FieldBlock>
           ) : null}
+          {m?.sourceUrl && (
+            <FieldBlock label="Источник">
+              <a href={m.sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all underline underline-offset-4 hover:text-white">
+                Официальная карточка в реестре ГИС
+              </a>
+            </FieldBlock>
+          )}
         </div>
         </div>
       </div>

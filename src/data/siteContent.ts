@@ -1,6 +1,7 @@
 import { getIndustryImageSrc } from './industryImages'
 import { getMemberImageSrc } from './memberImages'
 import { getSolutionImageSrc } from './solutionImages'
+import { registrySolutions } from './registrySolutions'
 
 export const navLinks = [
   { href: '#about', label: 'О нас' },
@@ -401,6 +402,9 @@ export const members = membersBase.map((item) => ({
 
 /** Доп. поля модалки решения (макет Figma) */
 export type SolutionModalFields = {
+  operator?: string
+  launchYear?: string
+  sourceUrl?: string
   company?: string
   industries?: string
   deliveryFormat?: string
@@ -408,6 +412,17 @@ export type SolutionModalFields = {
 }
 
 /** Решения (Figma Frame 27: карточки 880×653; картинки — `assets/solutions/{id}.png`) */
+export type Solution = {
+  id: string
+  title: string
+  description: string
+  topColor: string
+  image?: string
+  kind?: 'gis'
+  industryIds?: readonly string[]
+  modal?: SolutionModalFields
+}
+
 const solutionsBase = [
   {
     id: 's25',
@@ -769,7 +784,10 @@ const solutionsBase = [
   },
 ] as const
 
-export const solutions = solutionsBase.map((item) => ({
-  ...item,
-  image: getSolutionImageSrc(item.id),
-}))
+export const solutions: Solution[] = [
+  ...solutionsBase.map((item) => ({
+    ...item,
+    image: getSolutionImageSrc(item.id),
+  })),
+  ...registrySolutions,
+]

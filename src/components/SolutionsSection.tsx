@@ -18,9 +18,11 @@ export function SolutionsSection({
 }) {
   const filtered = industryId === null
     ? solutions
-    : solutions.filter((solution) =>
-        industryIdsBySolution[solution.id]?.includes(industryId),
-      )
+    : industryId === 'gis'
+      ? solutions.filter((solution) => solution.kind === 'gis')
+      : solutions.filter((solution) =>
+          (solution.industryIds ?? industryIdsBySolution[solution.id])?.includes(industryId),
+        )
 
   return (
     <section id="solutions" className="scroll-mt-24 bg-black px-4 py-16 md:px-8 md:py-20">
@@ -33,7 +35,7 @@ export function SolutionsSection({
             Технологии для реальных задач бизнеса
           </p>
           <div role="group" aria-label="Фильтр решений по отраслям" className="flex flex-wrap gap-3">
-            {[{ id: null, title: 'Все решения' }, ...projects].map((item) => (
+            {[{ id: null, title: 'Все решения' }, ...projects, { id: 'gis', title: 'Государственные системы' }].map((item) => (
               <button
                 key={item.id ?? 'all'}
                 type="button"
@@ -91,6 +93,7 @@ function SolutionResults({ items }: { items: typeof solutions }) {
               description={s.description}
               topColor={s.topColor}
               image={s.image}
+              isRegistry={s.kind === 'gis'}
               onOpen={() => setModalId(s.id)}
             />
           ))}
@@ -99,7 +102,7 @@ function SolutionResults({ items }: { items: typeof solutions }) {
           <div ref={showMoreBtnRef} className="flex justify-center">
             <button
               type="button"
-              onClick={() => setVisible(items.length)}
+              onClick={() => setVisible((count) => Math.min(count + 12, items.length))}
               className={secondaryBtnClass}
             >
               Показать ещё
@@ -126,7 +129,7 @@ function SolutionResults({ items }: { items: typeof solutions }) {
             title: modalSolution.title,
             description: modalSolution.description,
             modal:
-              'modal' in modalSolution ? modalSolution.modal : undefined,
+              modalSolution.modal,
           }}
           onClose={() => setModalId(null)}
         />
