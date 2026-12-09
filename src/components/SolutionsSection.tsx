@@ -60,8 +60,8 @@ export function SolutionsSection({
           <p className="w-full font-sans text-2xl font-semibold leading-[29px] text-white">
             Решения
           </p>
-          <p className="section-description max-w-[882px] text-white">
-            Технологии для реальных задач бизнеса
+          <p className="section-description max-w-[1200px] text-white">
+            Каталог цифровых решений Краснодарского края
           </p>
           <div className="relative w-full max-w-[720px]">
             <Search aria-hidden className="pointer-events-none absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-white/60" />
@@ -142,6 +142,7 @@ function SolutionResults({ items, hasQuery, onReset }: { items: typeof solutions
               topColor={s.topColor}
               image={s.image}
               isRegistry={s.kind === 'gis'}
+              organization={s.kind === 'gis' ? s.modal?.operator : s.modal?.company}
               companyCover={s.kind === 'digimap' ? s.modal?.company : undefined}
               onOpen={() => setModalId(s.id)}
             />
@@ -177,6 +178,7 @@ function SolutionResults({ items, hasQuery, onReset }: { items: typeof solutions
           solution={{
             title: modalSolution.title,
             description: modalSolution.description,
+            isRegistry: modalSolution.kind === 'gis',
             modal:
               modalSolution.modal,
           }}

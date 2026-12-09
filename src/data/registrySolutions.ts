@@ -133,7 +133,7 @@ export const registrySolutions: Solution[] = [
   {
     "id": "gis-1416",
     "title": "Региональная геоинформационная система Краснодарского края",
-    "description": "Региональная геоинформационная система. Подробное описание назначения требует уточнения по официальной карточке.",
+    "description": "Региональная геоинформационная система Краснодарского края.",
     "topColor": "#392735",
     "kind": "gis",
     "industryIds": [],
@@ -141,7 +141,8 @@ export const registrySolutions: Solution[] = [
       "operator": "ДИС КК",
       "launchYear": "2020",
       "industries": "Геоинформационные системы",
-      "sourceUrl": "https://ris.krasnodar.ru/is-1416/"
+      "sourceUrl": "https://ris.krasnodar.ru/is-1416/",
+      "dataNote": "В полученной выгрузке отсутствует описание функциональности."
     }
   },
   {
@@ -371,20 +372,21 @@ export const registrySolutions: Solution[] = [
   {
     "id": "gis-717",
     "title": "ГИС КК МСЭР",
-    "description": "Система зарегистрирована в государственном реестре Краснодарского края. Подробное описание пока недоступно.",
+    "description": "",
     "topColor": "#392735",
     "kind": "gis",
     "industryIds": [],
     "modal": {
       "operator": "ДИС КК",
       "launchYear": "2010",
-      "sourceUrl": "https://ris.krasnodar.ru/is-717/"
+      "sourceUrl": "https://ris.krasnodar.ru/is-717/",
+      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
     }
   },
   {
     "id": "gis-686",
     "title": "АИС «1С Гостехнадзор»",
-    "description": "Система Министерства сельского хозяйства Краснодарского края. Подробное описание пока недоступно.",
+    "description": "",
     "topColor": "#23483B",
     "kind": "gis",
     "industryIds": [
@@ -394,13 +396,14 @@ export const registrySolutions: Solution[] = [
       "operator": "Минсельхоз Краснодарского края",
       "launchYear": "2013",
       "industries": "Сельское хозяйство",
-      "sourceUrl": "https://ris.krasnodar.ru/is-686/"
+      "sourceUrl": "https://ris.krasnodar.ru/is-686/",
+      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
     }
   },
   {
     "id": "gis-676",
     "title": "Учёт субсидий",
-    "description": "Система Министерства сельского хозяйства Краснодарского края. Подробное описание пока недоступно.",
+    "description": "",
     "topColor": "#23483B",
     "kind": "gis",
     "industryIds": [
@@ -410,7 +413,8 @@ export const registrySolutions: Solution[] = [
       "operator": "Минсельхоз Краснодарского края",
       "launchYear": "2010",
       "industries": "Сельское хозяйство",
-      "sourceUrl": "https://ris.krasnodar.ru/is-676/"
+      "sourceUrl": "https://ris.krasnodar.ru/is-676/",
+      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
     }
   },
   {

@@ -83,7 +83,7 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-616-prediction",
     "title": "Система прогнозирования инфарктов и инсультов",
-    "description": "Система прогнозирования инфарктов и инсультов. Методика и характеристики требуют уточнения у разработчика.",
+    "description": "Система прогнозирования инфарктов и инсультов.",
     "topColor": "#244B63",
     "kind": "digimap",
     "industryIds": [
@@ -93,7 +93,8 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «Кортекс»",
       "industries": "Медицина",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Методика прогнозирования и характеристики не раскрыты в источнике."
     }
   },
   {
@@ -115,20 +116,21 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1613-sport",
     "title": "Олимпийские резервы",
-    "description": "Решение представлено в каталоге продуктов компании. Функциональные характеристики в источнике не раскрыты.",
+    "description": "",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
     }
   },
   {
     "id": "digi-1613-mfc",
     "title": "АИС МФЦ-ГосКод",
-    "description": "Автоматизированная информационная система для многофункциональных центров. Подробные характеристики требуют уточнения.",
+    "description": "Автоматизированная информационная система для многофункциональных центров. В каталоге разработчика также представлены «ГосКод-Очередь МФЦ» и «ГосКод-ОЧЕРЕДЬ».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -136,46 +138,50 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «С.К.А.Т»",
       "industries": "Государственные услуги",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Подробные характеристики продуктов не опубликованы."
     }
   },
   {
     "id": "digi-1613-quality",
     "title": "ГосКод-КАЧЕСТВО",
-    "description": "Решение линейки ГосКод. Функциональные характеристики в источнике не раскрыты.",
+    "description": "Продукт линейки «ГосКод».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Подробное описание не опубликовано в источнике."
     }
   },
   {
     "id": "digi-1613-operator",
     "title": "ТАБЛО ОПЕРАТОРА",
-    "description": "Решение представлено в каталоге продуктов компании. Подробное описание отсутствует.",
+    "description": "",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
     }
   },
   {
     "id": "digi-1613-infoprint",
     "title": "ГосКод-ИНФОПРИНТ",
-    "description": "Решение линейки ГосКод. Подробное описание отсутствует.",
+    "description": "Продукт линейки «ГосКод».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Подробное описание не опубликовано в источнике."
     }
   },
   {
@@ -209,27 +215,29 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1615-taskel",
     "title": "TaskelAI",
-    "description": "Программный продукт компании «АЛЬПА». Функциональные характеристики в исходном каталоге не раскрыты.",
+    "description": "",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "АЛЬПА",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
     }
   },
   {
     "id": "digi-1617-gotalent",
     "title": "GoTalent",
-    "description": "Программный продукт компании «АйТи Новация». Подробное описание в исходном каталоге отсутствует.",
+    "description": "",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «АйТи Новация»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
     }
   },
   {
@@ -313,7 +321,7 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1619-checkpoint",
     "title": "Передвижной КПМ «Рубеж ЮГ»",
-    "description": "Передвижной КПМ из линейки решений НПП «МВС». Технические характеристики в источнике не раскрыты.",
+    "description": "Передвижной КПМ линейки «Рубеж ЮГ».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -321,13 +329,14 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Технические характеристики не опубликованы в источнике."
     }
   },
   {
     "id": "digi-1619-mobile",
     "title": "Мобильный пост «Рубеж-Юг»",
-    "description": "Мобильный пост из линейки решений НПП «МВС». Технические характеристики требуют уточнения.",
+    "description": "Мобильный пост линейки «Рубеж-Юг».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -335,13 +344,14 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Технические характеристики не опубликованы в источнике."
     }
   },
   {
     "id": "digi-1619-station",
     "title": "Опорный пункт «Рубеж-Юг»",
-    "description": "Опорный пункт из линейки решений НПП «МВС». Подробное описание отсутствует.",
+    "description": "Опорный пункт линейки «Рубеж-Юг».",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -349,7 +359,8 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)"
+      "sourceLabel": "Digi-map — каталог решений (карта)",
+      "dataNote": "Технические характеристики не опубликованы в источнике."
     }
   },
   {
@@ -389,7 +400,7 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1618-gateways",
     "title": "Шлюзы автоматизации DALI и Modbus",
-    "description": "Шлюз DALI 64/32 и шлюз Modbus RTU/TCP. Поддержка Wi-Fi, MQTT, HTTP и CAN/RS-485 по данным каталога.",
+    "description": "Шлюзы DALI 64/32 и Modbus RTU/TCP с поддержкой Wi-Fi (MQTT, HTTP) и CAN/RS-485. Шлюз Modbus также поддерживает Ethernet.",
     "topColor": "#3F4838",
     "kind": "digimap",
     "industryIds": [
@@ -455,8 +466,8 @@ export const digimapSolutions: Solution[] = [
   },
   {
     "id": "digi-1618-android",
-    "title": "Smart KTM — клиентское приложение",
-    "description": "Клиентское Android-приложение Smart KTM.",
+    "title": "Smart KTM — серверное и клиентское ПО",
+    "description": "Серверное мультиплатформенное приложение Smart KTM и клиентское Android-приложение. Сервер поддерживает голосового помощника «Алиса», MQTT, API для интеграции, регистрацию пользователей и устройств, локальное и облачное развёртывание.",
     "topColor": "#3F4838",
     "kind": "digimap",
     "industryIds": [

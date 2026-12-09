@@ -6,6 +6,7 @@ import type { SolutionModalFields } from '../data/siteContent'
 export type SolutionModalSolution = {
   title: string
   description: string
+  isRegistry?: boolean
   modal?: SolutionModalFields
 }
 
@@ -74,6 +75,7 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
         </button>
 
         <div className="flex flex-col gap-10">
+          <div><span className="rounded-full border border-white/25 px-3 py-1.5 text-sm font-semibold text-white/90">{solution.isRegistry ? "ГИС" : "Решение"}</span></div>
           <h2
             id="solution-modal-title"
             className="max-w-[1016px] pr-16 font-sans text-[32px] font-semibold leading-[140%] text-white md:text-[40px]"
@@ -95,7 +97,8 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
           {m?.operator && <FieldBlock label="Оператор системы">{m.operator}</FieldBlock>}
           {m?.launchYear && <FieldBlock label="Год ввода в эксплуатацию">{m.launchYear}</FieldBlock>}
 
-          <FieldBlock label="Описание">{solution.description}</FieldBlock>
+          {solution.description && <FieldBlock label="Описание">{solution.description}</FieldBlock>}
+          {m?.dataNote && <p className="text-sm leading-relaxed text-white/60">{m.dataNote}</p>}
 
           {m?.industries ? (
             <FieldBlock label="Применимость к отраслям">{m.industries}</FieldBlock>

@@ -6,6 +6,7 @@ type SolutionCardProps = {
   /** `src/assets/solutions/{id}.png` — если файла нет, только подложка */
   image?: string
   isRegistry?: boolean
+  organization?: string
   companyCover?: string
   onOpen: () => void
 }
@@ -16,6 +17,7 @@ export function SolutionCard({
   topColor,
   image,
   isRegistry = false,
+  organization,
   companyCover,
   onOpen,
 }: SolutionCardProps) {
@@ -58,13 +60,23 @@ export function SolutionCard({
           </div>
         ) : null}
       </div>
-      <div className="solution-card-bottom flex min-h-[230px] flex-1 flex-col gap-3 rounded-[28px] p-5 sm:p-6">
+      <div className="solution-card-bottom flex min-h-[260px] flex-1 flex-col gap-3 rounded-[28px] p-5 sm:p-6">
+        <div className="flex items-center gap-2">
+          <span className="rounded-full border border-white/25 px-2.5 py-1 text-[11px] font-semibold tracking-wide text-white/90">{isRegistry ? 'ГИС' : 'Решение'}</span>
+        </div>
         <h3 className="shrink-0 text-pretty line-clamp-3 text-xl font-semibold leading-snug text-white">
           {title}
         </h3>
-        <p className="min-h-0 overflow-hidden text-pretty line-clamp-4 text-base leading-relaxed text-white/80">
-          {description}
-        </p>
+        {organization && (
+          <p className="text-sm leading-snug text-white/75">
+            <span className="text-white/55">{isRegistry ? 'Оператор: ' : 'Разработчик: '}</span>{organization}
+          </p>
+        )}
+        {description && (
+          <p className="min-h-0 overflow-hidden text-pretty line-clamp-4 text-base leading-relaxed text-white/80">
+            {description}
+          </p>
+        )}
         <span className="mt-auto pt-2 text-sm font-semibold text-white/90">Подробнее →</span>
       </div>
     </article>
