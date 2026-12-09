@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import { projects, solutions } from '../data/siteContent'
-import { industryIdsBySolution } from '../data/solutionIndustries'
+import { industryIdsBySolution, featuredByIndustry } from '../data/solutionIndustries'
 import { SolutionCard } from './SolutionCard'
 import { SolutionModal } from './SolutionModal'
 
@@ -20,11 +20,20 @@ export function SolutionsSection({
     ? solutions
     : industryId === 'gis'
       ? solutions.filter((solution) => solution.kind === 'gis')
-      : industryId === 'commercial'
-        ? solutions.filter((solution) => solution.kind !== 'gis')
-        : solutions.filter((solution) =>
+      : solutions.filter((solution) =>
           (solution.industryIds ?? industryIdsBySolution[solution.id])?.includes(industryId),
-        )
+        ).sort((a, b) => {
+          const priority = featuredByIndustry[industryId] ?? []
+          const rank = (id: string) => {
+            const index = priority.indexOf(id)
+            return index === -1 ? priority.length : index
+          }
+          return rank(a.id) - rank(b.id)
+        })
+
+  const selectedTitle = industryId === 'gis'
+    ? 'Государственные системы'
+    : projects.find((project) => project.id === industryId)?.title ?? 'Все решения'
 
   return (
     <section id="solutions" className="scroll-mt-24 bg-black px-4 py-16 md:px-8 md:py-20">
@@ -37,7 +46,7 @@ export function SolutionsSection({
             Технологии для реальных задач бизнеса
           </p>
           <div role="group" aria-label="Фильтр решений по отраслям" className="flex flex-wrap gap-3">
-            {[{ id: null, title: 'Все решения' }, ...projects, { id: 'gis', title: 'Государственные системы' }, { id: 'commercial', title: 'Другие решения' }].map((item) => (
+            {[{ id: null, title: 'Все решения' }, ...projects, { id: 'gis', title: 'Государственные системы' }].map((item) => (
               <button
                 key={item.id ?? 'all'}
                 type="button"
@@ -49,7 +58,7 @@ export function SolutionsSection({
               </button>
             ))}
           </div>
-          <p aria-live="polite" className="text-base text-white/70">Найдено решений: {filtered.length}</p>
+          <p aria-live="polite" className="text-base text-white/70">{selectedTitle} · Найдено решений: {filtered.length}</p>
         </div>
         <SolutionResults key={industryId ?? 'all'} items={filtered} />
       </div>
@@ -80,14 +89,14 @@ function SolutionResults({ items }: { items: typeof solutions }) {
     ? items.find((s) => s.id === modalId)
     : null
   const showMore = visible < items.length
-  const showCollapse = !showMore && items.length > INITIAL
+  const showCollapse = visible > INITIAL
 
   return (
     <>
         {items.length === 0 && (
           <p className="w-full text-white/80">В этой отрасли пока нет решений. Выберите другую отрасль или откройте все решения.</p>
         )}
-        <div className="flex w-full flex-wrap content-start items-start justify-center gap-8">
+        <div className="grid w-full grid-cols-1 items-stretch gap-6 md:grid-cols-2 xl:grid-cols-3">
           {items.slice(0, visible).map((s) => (
             <SolutionCard
               key={s.id}

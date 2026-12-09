@@ -27,3 +27,13 @@ export const industryIdsBySolution: Record<string, readonly string[]> = {
   s23: ['2', '4', '6'],
   s24: [],
 }
+
+/** Редакционный порядок: специализированные решения перед межотраслевыми. */
+export const featuredByIndustry: Record<string, readonly string[]> = {
+  '1': ['s6', 'gis-686', 'gis-676', 's11'],
+  '2': ['s25', 's23'],
+  '3': ['s7', 'digi-1618-gateways', 'digi-1618-relays', 'digi-1618-leaks', 'digi-1618-interfaces', 'digi-1618-android', 's25'],
+  '4': ['s4', 's5', 's14', 'digi-1618-gateways', 'digi-1618-relays', 'digi-1618-interfaces'],
+  '5': ['s6', 'gis-126', 's10', 's9'],
+  '6': ['gis-2619', 's13', 'digi-616-quattroplex', 'digi-616-genome', 'digi-616-vascular', 'digi-616-micro', 'digi-616-lung', 'digi-616-prediction'],
+}
