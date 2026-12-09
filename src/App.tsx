@@ -10,15 +10,16 @@ import { SolutionsSection } from './components/SolutionsSection'
 
 function App() {
   const [industryId, setIndustryId] = useState<string | null>(null)
+  const [query, setQuery] = useState('')
   return (
     <div className="min-h-screen bg-black font-sans text-white antialiased">
       <Navbar />
       <main>
         <Hero />
         <Services />
-        <Industries onSelect={setIndustryId} />
+        <Industries onSelect={(id) => { setQuery(''); setIndustryId(id) }} />
         <MembersSection />
-        <SolutionsSection industryId={industryId} onSelect={setIndustryId} />
+        <SolutionsSection industryId={industryId} onSelect={setIndustryId} query={query} onQueryChange={setQuery} />
         <ContactForm />
       </main>
       <Footer />
