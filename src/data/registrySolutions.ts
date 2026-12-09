@@ -133,7 +133,7 @@ export const registrySolutions: Solution[] = [
   {
     "id": "gis-1416",
     "title": "Региональная геоинформационная система Краснодарского края",
-    "description": "Региональная геоинформационная система Краснодарского края.",
+    "description": "Геоинформационная система для работы с цифровыми пространственными и картографическими данными Краснодарского края. Используется органами власти при решении задач регионального управления.",
     "topColor": "#392735",
     "kind": "gis",
     "industryIds": [],
@@ -141,8 +141,7 @@ export const registrySolutions: Solution[] = [
       "operator": "ДИС КК",
       "launchYear": "2020",
       "industries": "Геоинформационные системы",
-      "sourceUrl": "https://ris.krasnodar.ru/is-1416/",
-      "dataNote": "В полученной выгрузке отсутствует описание функциональности."
+      "sourceUrl": "https://ris.krasnodar.ru/is-1416/"
     }
   },
   {
@@ -372,21 +371,20 @@ export const registrySolutions: Solution[] = [
   {
     "id": "gis-717",
     "title": "ГИС КК МСЭР",
-    "description": "",
+    "description": "Информационная система планирования и мониторинга социально-экономического развития Краснодарского края. Предназначена для сбора и анализа показателей развития региона.",
     "topColor": "#392735",
     "kind": "gis",
     "industryIds": [],
     "modal": {
       "operator": "ДИС КК",
       "launchYear": "2010",
-      "sourceUrl": "https://ris.krasnodar.ru/is-717/",
-      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
+      "sourceUrl": "https://ris.krasnodar.ru/is-717/"
     }
   },
   {
     "id": "gis-686",
     "title": "АИС «1С Гостехнадзор»",
-    "description": "",
+    "description": "Информационная система на платформе «1С:Предприятие» для ведения учёта в сфере гостехнадзора, включая регистрацию техники и сведения о технических осмотрах.",
     "topColor": "#23483B",
     "kind": "gis",
     "industryIds": [
@@ -396,14 +394,13 @@ export const registrySolutions: Solution[] = [
       "operator": "Минсельхоз Краснодарского края",
       "launchYear": "2013",
       "industries": "Сельское хозяйство",
-      "sourceUrl": "https://ris.krasnodar.ru/is-686/",
-      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
+      "sourceUrl": "https://ris.krasnodar.ru/is-686/"
     }
   },
   {
     "id": "gis-676",
     "title": "Учёт субсидий",
-    "description": "",
+    "description": "Государственная информационная система для учёта бюджетных средств, предоставляемых сельскохозяйственным товаропроизводителям в форме субсидий. Используется при регистрации заявок и учёте результатов отбора получателей господдержки.",
     "topColor": "#23483B",
     "kind": "gis",
     "industryIds": [
@@ -413,8 +410,7 @@ export const registrySolutions: Solution[] = [
       "operator": "Минсельхоз Краснодарского края",
       "launchYear": "2010",
       "industries": "Сельское хозяйство",
-      "sourceUrl": "https://ris.krasnodar.ru/is-676/",
-      "dataNote": "В реестре доступны основные сведения о системе. Описание карточки не удалось получить."
+      "sourceUrl": "https://ris.krasnodar.ru/is-676/"
     }
   },
   {

@@ -407,7 +407,6 @@ export type SolutionModalFields = {
   launchYear?: string
   sourceUrl?: string
   sourceLabel?: string
-  dataNote?: string
   company?: string
   industries?: string
   deliveryFormat?: string

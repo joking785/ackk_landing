@@ -98,7 +98,6 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
           {m?.launchYear && <FieldBlock label="Год ввода в эксплуатацию">{m.launchYear}</FieldBlock>}
 
           {solution.description && <FieldBlock label="Описание">{solution.description}</FieldBlock>}
-          {m?.dataNote && <p className="text-sm leading-relaxed text-white/60">{m.dataNote}</p>}
 
           {m?.industries ? (
             <FieldBlock label="Применимость к отраслям">{m.industries}</FieldBlock>

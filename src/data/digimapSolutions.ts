@@ -83,7 +83,7 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-616-prediction",
     "title": "Система прогнозирования инфарктов и инсультов",
-    "description": "Система прогнозирования инфарктов и инсультов.",
+    "description": "Медицинская информационная система, предназначенная для прогнозирования инфарктов и инсультов.",
     "topColor": "#244B63",
     "kind": "digimap",
     "industryIds": [
@@ -93,8 +93,7 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «Кортекс»",
       "industries": "Медицина",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Методика прогнозирования и характеристики не раскрыты в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
@@ -116,21 +115,20 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1613-sport",
     "title": "Олимпийские резервы",
-    "description": "",
+    "description": "Программное обеспечение для работы в сфере спортивных соревнований, включённое в реестр российского ПО.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1613-mfc",
     "title": "АИС МФЦ-ГосКод",
-    "description": "Автоматизированная информационная система для многофункциональных центров. В каталоге разработчика также представлены «ГосКод-Очередь МФЦ» и «ГосКод-ОЧЕРЕДЬ».",
+    "description": "Информационная система для многофункциональных центров предоставления государственных и муниципальных услуг.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -138,50 +136,46 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «С.К.А.Т»",
       "industries": "Государственные услуги",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Подробные характеристики продуктов не опубликованы."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1613-quality",
     "title": "ГосКод-КАЧЕСТВО",
-    "description": "Продукт линейки «ГосКод».",
+    "description": "Система оценки качества обслуживания посетителей, предназначенная для получения обратной связи о работе специалистов.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Подробное описание не опубликовано в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1613-operator",
     "title": "ТАБЛО ОПЕРАТОРА",
-    "description": "",
+    "description": "Табло оператора «ГосКод-ТО» — компонент системы организации обслуживания посетителей в учреждениях.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1613-infoprint",
     "title": "ГосКод-ИНФОПРИНТ",
-    "description": "Продукт линейки «ГосКод».",
+    "description": "Программное обеспечение для информационных киосков, позволяющее пользователям находить справочные сведения и печатать подготовленные документы.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «С.К.А.Т»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Подробное описание не опубликовано в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
@@ -215,29 +209,27 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1615-taskel",
     "title": "TaskelAI",
-    "description": "",
+    "description": "Программный продукт TaskelAI компании «АЛЬПА», представленный в региональном каталоге цифровых решений Digi-map.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "АЛЬПА",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1617-gotalent",
     "title": "GoTalent",
-    "description": "",
+    "description": "Веб-сервис для оценки и развития компетенций сотрудников. Позволяет оценивать знания и навыки персонала и формировать отчёты по результатам оценки.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
     "modal": {
       "company": "ООО «АйТи Новация»",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "В источнике указано название продукта; подробное описание не опубликовано."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
@@ -321,7 +313,7 @@ export const digimapSolutions: Solution[] = [
   {
     "id": "digi-1619-checkpoint",
     "title": "Передвижной КПМ «Рубеж ЮГ»",
-    "description": "Передвижной КПМ линейки «Рубеж ЮГ».",
+    "description": "Передвижной комплекс линейки «Рубеж ЮГ», предназначенный для организации работы служебных нарядов на контрольных пунктах.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -329,14 +321,13 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Технические характеристики не опубликованы в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1619-mobile",
     "title": "Мобильный пост «Рубеж-Юг»",
-    "description": "Мобильный пост линейки «Рубеж-Юг».",
+    "description": "Мобильный комплекс для организации несения службы нарядами и работы с информацией о транспортных средствах на контрольных постах.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -344,14 +335,13 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Технические характеристики не опубликованы в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
     "id": "digi-1619-station",
     "title": "Опорный пункт «Рубеж-Юг»",
-    "description": "Опорный пункт линейки «Рубеж-Юг».",
+    "description": "Комплекс стационарного опорного пункта линейки «Рубеж-Юг» для организации несения службы нарядами.",
     "topColor": "#34313E",
     "kind": "digimap",
     "industryIds": [],
@@ -359,8 +349,7 @@ export const digimapSolutions: Solution[] = [
       "company": "ООО «НПП «МВС»",
       "industries": "Безопасность",
       "sourceUrl": "https://www.digi-map.ru/map/",
-      "sourceLabel": "Digi-map — каталог решений (карта)",
-      "dataNote": "Технические характеристики не опубликованы в источнике."
+      "sourceLabel": "Digi-map — каталог решений (карта)"
     }
   },
   {
