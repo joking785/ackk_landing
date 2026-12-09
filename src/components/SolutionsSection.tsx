@@ -20,7 +20,9 @@ export function SolutionsSection({
     ? solutions
     : industryId === 'gis'
       ? solutions.filter((solution) => solution.kind === 'gis')
-      : solutions.filter((solution) =>
+      : industryId === 'commercial'
+        ? solutions.filter((solution) => solution.kind !== 'gis')
+        : solutions.filter((solution) =>
           (solution.industryIds ?? industryIdsBySolution[solution.id])?.includes(industryId),
         )
 
@@ -35,7 +37,7 @@ export function SolutionsSection({
             Технологии для реальных задач бизнеса
           </p>
           <div role="group" aria-label="Фильтр решений по отраслям" className="flex flex-wrap gap-3">
-            {[{ id: null, title: 'Все решения' }, ...projects, { id: 'gis', title: 'Государственные системы' }].map((item) => (
+            {[{ id: null, title: 'Все решения' }, ...projects, { id: 'gis', title: 'Государственные системы' }, { id: 'commercial', title: 'Другие решения' }].map((item) => (
               <button
                 key={item.id ?? 'all'}
                 type="button"
@@ -94,6 +96,7 @@ function SolutionResults({ items }: { items: typeof solutions }) {
               topColor={s.topColor}
               image={s.image}
               isRegistry={s.kind === 'gis'}
+              companyCover={s.kind === 'digimap' ? s.modal?.company : undefined}
               onOpen={() => setModalId(s.id)}
             />
           ))}

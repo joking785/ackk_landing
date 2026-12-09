@@ -111,7 +111,7 @@ export function SolutionModal({ solution, onClose }: SolutionModalProps) {
           {m?.sourceUrl && (
             <FieldBlock label="Источник">
               <a href={m.sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all underline underline-offset-4 hover:text-white">
-                Официальная карточка в реестре ГИС
+                {m.sourceLabel ?? 'Официальная карточка в реестре ГИС'}
               </a>
             </FieldBlock>
           )}

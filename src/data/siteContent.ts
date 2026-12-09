@@ -2,6 +2,7 @@ import { getIndustryImageSrc } from './industryImages'
 import { getMemberImageSrc } from './memberImages'
 import { getSolutionImageSrc } from './solutionImages'
 import { registrySolutions } from './registrySolutions'
+import { digimapSolutions } from './digimapSolutions'
 
 export const navLinks = [
   { href: '#about', label: 'О нас' },
@@ -405,6 +406,7 @@ export type SolutionModalFields = {
   operator?: string
   launchYear?: string
   sourceUrl?: string
+  sourceLabel?: string
   company?: string
   industries?: string
   deliveryFormat?: string
@@ -418,7 +420,7 @@ export type Solution = {
   description: string
   topColor: string
   image?: string
-  kind?: 'gis'
+  kind?: 'gis' | 'digimap'
   industryIds?: readonly string[]
   modal?: SolutionModalFields
 }
@@ -790,4 +792,5 @@ export const solutions: Solution[] = [
     image: getSolutionImageSrc(item.id),
   })),
   ...registrySolutions,
+  ...digimapSolutions,
 ]
