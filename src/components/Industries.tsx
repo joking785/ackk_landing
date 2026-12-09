@@ -15,7 +15,7 @@ export function Industries({ onSelect }: { onSelect: (id: string) => void }) {
   return (
     <section id="projects" className="bg-black px-4 py-16 md:px-8 md:py-20">
       <div className="mx-auto flex max-w-[1792px] flex-col items-center gap-12">
-        <div className="flex w-full flex-col items-center gap-8 text-center">
+        <div className="flex w-full flex-col items-start gap-8 text-left">
           <p className="w-full font-sans text-2xl font-semibold leading-[29px] text-white">
             Отрасли и направления цифровизации
           </p>
