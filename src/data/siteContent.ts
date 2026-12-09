@@ -777,10 +777,10 @@ const solutionsBase = [
 ] as const
 
 export const solutions: Solution[] = [
-  ...solutionsBase.map((item) => ({
-    ...item,
-    image: getSolutionImageSrc(item.id),
-  })),
+  ...solutionsBase,
   ...registrySolutions,
   ...digimapSolutions,
-]
+].map((item) => ({
+  ...item,
+  image: getSolutionImageSrc(item.id),
+}))
