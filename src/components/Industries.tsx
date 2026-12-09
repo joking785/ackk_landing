@@ -32,11 +32,6 @@ export function Industries({ onSelect }: { onSelect: (id: string) => void }) {
                 : 'min-w-0 md:col-span-6 xl:col-span-4'}
             >
               <ProjectCard title={p.title} image={p.image} onSelect={() => onSelect(p.id)} />
-              {p.id === 'gis' && (
-                <p className="mt-2 text-center text-xs text-white/55">
-                  Фото: <a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">NOIRLab/NSF/AURA/T. Slovinský</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">CC BY 4.0</a> · кадрирование и затемнение
-                </p>
-              )}
             </div>
           ))}
         </div>

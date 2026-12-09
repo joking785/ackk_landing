@@ -51,6 +51,12 @@ export function Footer() {
             >
               Политика конфиденциальности
             </a>
+            <details className="text-xs leading-relaxed text-white/70">
+              <summary className="cursor-pointer hover:text-white">Источники изображений</summary>
+              <p className="mt-2">
+                Фото баннера государственных информационных систем: <a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">NOIRLab/NSF/AURA/T. Slovinský</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">CC BY 4.0</a> · кадрирование и затемнение.
+              </p>
+            </details>
           </div>
         </div>
       </div>
