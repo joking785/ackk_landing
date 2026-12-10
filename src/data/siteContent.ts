@@ -1,6 +1,8 @@
 import { getIndustryImageSrc } from './industryImages'
 import { getMemberImageSrc } from './memberImages'
 import { getSolutionImageSrc } from './solutionImages'
+import { registrySolutions } from './registrySolutions'
+import { digimapSolutions } from './digimapSolutions'
 
 export const navLinks = [
   { href: '#about', label: 'О нас' },
@@ -401,6 +403,10 @@ export const members = membersBase.map((item) => ({
 
 /** Доп. поля модалки решения (макет Figma) */
 export type SolutionModalFields = {
+  operator?: string
+  launchYear?: string
+  sourceUrl?: string
+  sourceLabel?: string
   company?: string
   industries?: string
   deliveryFormat?: string
@@ -408,12 +414,23 @@ export type SolutionModalFields = {
 }
 
 /** Решения (Figma Frame 27: карточки 880×653; картинки — `assets/solutions/{id}.png`) */
+export type Solution = {
+  id: string
+  title: string
+  description: string
+  topColor: string
+  image?: string
+  kind?: 'gis' | 'digimap'
+  industryIds?: readonly string[]
+  modal?: SolutionModalFields
+}
+
 const solutionsBase = [
   {
     id: 's25',
     title: 'Цифровой двойник города',
     description:
-        '3D-модель города для привлечения новых жителей и управления строительными проектами. Публикуется в приложении, где можно рассмотреть город и любой строящийся объект, администрации даёт систему визуального управления строительными проектами для планирования архитектурного облика города.',
+        '3D-модель города для знакомства с городской средой и визуального управления строительными проектами. Помогает администрации планировать архитектурный облик города.',
     topColor: '#73111F',
     modal: {
       company: 'АЦР КК',
@@ -468,7 +485,7 @@ const solutionsBase = [
       deliveryFormat:
         'Проектное внедрение и интеграция в инфраструктуру заказчика (call-центр / горячая линия)',
       deployments:
-        'Контакт-центра «Солярис», фитнес-центр «Железо»',
+        'Контакт-центр «Солярис», фитнес-центр «Железо»',
     },
   },
   {
@@ -515,8 +532,6 @@ const solutionsBase = [
         'Транспортная логистика, Сельское хозяйство (мониторинг спецтехники), Курьерские службы, ЖКХ',
       deliveryFormat:
         'Облачная телематическая платформа с подключением ГЛОНАСС/GPS-оборудования',
-      deployments:
-        'Публичные кейсы внедрения в открытых источниках не обнаружены',
     },
   },
   {
@@ -547,8 +562,6 @@ const solutionsBase = [
         'Центры обработки данных (ЦОД), Системные интеграторы, Крупный бизнес с собственной серверной базой',
       deliveryFormat:
         'Программный комплекс с внедрением в инфраструктуру заказчика',
-      deployments:
-        'Публичные кейсы внедрения в открытых источниках не обнаружены',
     },
   },
   {
@@ -595,15 +608,13 @@ const solutionsBase = [
         'Госсектор, здравоохранение, образование, промышленность и металлургия, сельское хозяйство, строительство, ТЭК, торговля, CRM-направление',
       deliveryFormat:
         'Лицензии 1С, электронная поставка, облачные сервисы 1С и проектное внедрение',
-      deployments:
-        'Публичные кейсы по конкретным конфигурациям в открытых источниках не систематизированы',
     },
   },
   {
     id: 's12',
     title: 'Платформа игровой корпоративной валюты',
     description:
-      'Цифровая система нематериальной мотивации, превращающая корпоративную жизнь в увлекательную игру: мотивируйте команду, поощряйте результат, укрепляйте бренд компании и снижайте затраты на рекрутинг',
+      'Цифровая система нематериальной мотивации сотрудников на основе игровой корпоративной валюты. Позволяет поощрять достижения и поддерживать вовлечённость команды.',
     topColor: '#FF6939',
     modal: {
       company: 'Пятый Элемент, ООО',
@@ -625,8 +636,7 @@ const solutionsBase = [
       industries:
         'Медицинские ВУЗы и ССУЗы, Многопрофильные клиники, Системы повышения квалификации врачей',
       deliveryFormat: 'Лицензия на 12 месяцев / web-платформа',
-      deployments:
-        'Публичные кейсы внедрения в открытых источниках не раскрываются; продукт доступен по лицензионной модели и партнерским продажам',
+
     },
   },
   {
@@ -641,8 +651,6 @@ const solutionsBase = [
         'Энергетика, промышленные предприятия, объекты электросетевого хозяйства, диспетчерские центры',
       deliveryFormat:
         'Проектное внедрение программного комплекса под контур заказчика',
-      deployments:
-        'Публичные кейсы внедрения в открытых источниках не обнаружены',
     },
   },
   {
@@ -686,8 +694,6 @@ const solutionsBase = [
       industries: 'Органы государственной власти',
       deliveryFormat:
         'Цифровая платформа с личными кабинетами и серверной частью, внедряемая под контур заказчика',
-      deployments:
-        'Платформа ЖКХ; публичные заказчики по карточке решения не раскрываются',
     },
   },
   {
@@ -769,7 +775,11 @@ const solutionsBase = [
   },
 ] as const
 
-export const solutions = solutionsBase.map((item) => ({
+export const solutions: Solution[] = [
+  ...solutionsBase,
+  ...registrySolutions,
+  ...digimapSolutions,
+].map((item) => ({
   ...item,
   image: getSolutionImageSrc(item.id),
 }))
